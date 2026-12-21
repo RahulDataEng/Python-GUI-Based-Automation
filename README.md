@@ -1,3 +1,4 @@
+<img width="1366" height="768" alt="Screenshot 2026-12-21 094708" src="https://github.com/user-attachments/assets/a8e02458-34ee-4a5a-a57e-5c393b999972" />
 # Python GUI Based Automation
 A desktop application built with Python and Tkinter to automate Excel data processing.
 
